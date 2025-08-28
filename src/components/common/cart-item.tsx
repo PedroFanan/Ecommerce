@@ -1,5 +1,5 @@
 import { MinusIcon, PlusIcon, TrashIcon } from "lucide-react";
-import Image from "next/image";
+import SafeImage from "@/components/common/SafeImage";
 import { toast } from "sonner";
 
 import { formatCentsToBRL } from "@/helpers/money";
@@ -59,7 +59,7 @@ const CartItem = ({
   return (
     <div className="flex items-center justify-between">
       <div className="flex items-center gap-4">
-        <Image
+        <SafeImage
           src={productVariantImageUrl}
           alt={productVariantName}
           width={78}

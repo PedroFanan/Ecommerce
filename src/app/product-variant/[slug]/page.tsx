@@ -1,5 +1,5 @@
 import { eq } from "drizzle-orm";
-import Image from "next/image";
+import SafeImage from "@/components/common/SafeImage";
 import { notFound } from "next/navigation";
 
 import Footer from "@/components/common/footer";
@@ -41,7 +41,7 @@ const ProductVariantPage = async ({ params }: ProductVariantPageProps) => {
     <>
       <Header />
       <div className="flex flex-col space-y-6">
-        <Image
+        <SafeImage
           src={productVariant.imageUrl}
           alt={productVariant.name}
           sizes="100vw"

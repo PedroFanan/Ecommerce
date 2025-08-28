@@ -1,4 +1,4 @@
-import Image from "next/image";
+import SafeImage from "@/components/common/SafeImage";
 import React from "react";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -53,13 +53,12 @@ const CartSummary = ({
         {products.map((product) => (
           <div className="flex items-center justify-between" key={product.id}>
             <div className="flex items-center gap-4">
-              <Image
+               <SafeImage
                 src={product.imageUrl}
                 alt={product.name}
                 width={78}
                 height={78}
-                className="rounded-lg"
-              />
+                className="rounded-lg"/>
               <div className="flex flex-col gap-1">
                 <p className="text-sm font-semibold">{product.name}</p>
                 <p className="text-muted-foreground text-xs font-medium">

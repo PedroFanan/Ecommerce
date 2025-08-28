@@ -1,4 +1,4 @@
-import Image from "next/image";
+import SafeImage from "@/components/common/SafeImage";
 import Link from "next/link";
 
 import { productTable, productVariantTable } from "@/db/schema";
@@ -19,7 +19,7 @@ const ProductItem = ({ product, textContainerClassName }: ProductItemProps) => {
       href={`/product-variant/${firstVariant.slug}`}
       className="flex flex-col gap-4"
     >
-      <Image
+      <SafeImage
         src={firstVariant.imageUrl}
         alt={firstVariant.name}
         sizes="100vw"

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import SafeImage from "@/components/common/SafeImage";
 import Link from "next/link";
 
 import { productVariantTable } from "@/db/schema";
@@ -24,7 +24,7 @@ const VariantSelector = ({
               : ""
           }
         >
-          <Image
+          <SafeImage
             width={68}
             height={68}
             src={variant.imageUrl}
